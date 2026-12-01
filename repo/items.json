@@ -1,0 +1,1752 @@
+[
+  {
+    "nombre": "Dedal de latón",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Daño",
+    "efecto": "+0.5 de daño plano"
+  },
+  {
+    "nombre": "Cinta roja",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Velocidad",
+    "efecto": "+5% de velocidad"
+  },
+  {
+    "nombre": "Piedra pulida",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Alcance",
+    "efecto": "+0.3 de alcance"
+  },
+  {
+    "nombre": "Trébol seco",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Suerte",
+    "efecto": "+1 de suerte"
+  },
+  {
+    "nombre": "Bolsa de cuero",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "+10% de monedas al recogerlas"
+  },
+  {
+    "nombre": "Llavero oxidado",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "Empiezas cada bioma con 1 llave"
+  },
+  {
+    "nombre": "Vela corta",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Energía",
+    "efecto": "+10 de energía máxima"
+  },
+  {
+    "nombre": "Hueso de pollo",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Medio corazón cada 3 salas limpias"
+  },
+  {
+    "nombre": "Diente de leche",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Daño",
+    "efecto": "+10% de daño a enemigos bajo 20% de vida"
+  },
+  {
+    "nombre": "Botón de cobre",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "+5% de cadencia"
+  },
+  {
+    "nombre": "Pañuelo viejo",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "-5% de daño recibido"
+  },
+  {
+    "nombre": "Canica azul",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "+5% de velocidad de proyectil"
+  },
+  {
+    "nombre": "Lazo de hilo",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Atrae objetos del suelo desde 1 tile"
+  },
+  {
+    "nombre": "Pluma gris",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Velocidad",
+    "efecto": "Dash con +10% de distancia"
+  },
+  {
+    "nombre": "Dado de hueso",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Suerte",
+    "efecto": "Un reroll gratis en la primera tienda"
+  },
+  {
+    "nombre": "Cuenta de ámbar",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "+3% de probabilidad de quemadura"
+  },
+  {
+    "nombre": "Cuenta de jade",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "+3% de probabilidad de veneno"
+  },
+  {
+    "nombre": "Cuenta de rubí",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "+3% de probabilidad de sangrado"
+  },
+  {
+    "nombre": "Cuenta de zafiro",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "+3% de probabilidad de ralentizar"
+  },
+  {
+    "nombre": "Moneda doble",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "10% de que una moneda valga el doble"
+  },
+  {
+    "nombre": "Mecha corta",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Explosivo",
+    "efecto": "Empiezas con 1 bomba más"
+  },
+  {
+    "nombre": "Cerilla",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Tus disparos encienden antorchas y barriles"
+  },
+  {
+    "nombre": "Botella vacía",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Espacio para 1 consumible extra"
+  },
+  {
+    "nombre": "Bellota",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "+0.5 corazón máximo"
+  },
+  {
+    "nombre": "Espejo roto",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "7% de bloquear un proyectil"
+  },
+  {
+    "nombre": "Anzuelo",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Ves el contenido de los cofres cerrados"
+  },
+  {
+    "nombre": "Linterna sorda",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Muestra las salas adyacentes"
+  },
+  {
+    "nombre": "Calcetín de lana",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "No resbalas en suelo helado"
+  },
+  {
+    "nombre": "Bota de goma",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "-20% de daño de charcos"
+  },
+  {
+    "nombre": "Carrete",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos giran un poco hacia los enemigos"
+  },
+  {
+    "nombre": "Hoja de laurel",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Las curaciones consumibles curan +25%"
+  },
+  {
+    "nombre": "Colgante de plomo",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "+1 de armadura"
+  },
+  {
+    "nombre": "Péndulo",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Suerte",
+    "efecto": "+2 de suerte en salas del tesoro"
+  },
+  {
+    "nombre": "Rueda de cobre",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "+5% de alcance mientras estás quieto"
+  },
+  {
+    "nombre": "Sello de cera",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Los cofres tienen 5% más de probabilidad de dar T1 o mejor"
+  },
+  {
+    "nombre": "Mapa arrugado",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Marca el camino hasta el jefe"
+  },
+  {
+    "nombre": "Pata de conejo vieja",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Suerte",
+    "efecto": "+1 de suerte por cada 20 monedas (máx. +3)"
+  },
+  {
+    "nombre": "Cuerno astillado",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Daño",
+    "efecto": "+3% de daño a jefes"
+  },
+  {
+    "nombre": "Guante de trapo",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Puedes empujar piedras"
+  },
+  {
+    "nombre": "Alfiler",
+    "rareza": "T0",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "+5% de daño a enemigos con sangrado"
+  },
+  {
+    "nombre": "Cristal prisma",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos atraviesan 1 enemigo"
+  },
+  {
+    "nombre": "Hilo de araña",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos buscan enemigos con 15% de fuerza"
+  },
+  {
+    "nombre": "Aro de acero",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos regresan tras 3 tiles"
+  },
+  {
+    "nombre": "Semilla ramificada",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "12% de dividir el disparo en 2"
+  },
+  {
+    "nombre": "Lupa",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "+1 de alcance, -10% de cadencia"
+  },
+  {
+    "nombre": "Pistón",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "+25% de cadencia, -10% de daño"
+  },
+  {
+    "nombre": "Plomada",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "+30% de daño, -10% de cadencia, proyectil más lento"
+  },
+  {
+    "nombre": "Cuenta espectral",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos pasan sobre rocas y fosos"
+  },
+  {
+    "nombre": "Aguja de coser",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Disparo doble en abanico, 60% de daño cada uno"
+  },
+  {
+    "nombre": "Resorte",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos rebotan 2 veces"
+  },
+  {
+    "nombre": "Polvo de estrellas",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Cada 8 disparos sale uno grande con triple daño"
+  },
+  {
+    "nombre": "Tinta negra",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos dejan un charco que ralentiza 1 s"
+  },
+  {
+    "nombre": "Savia viscosa",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "El veneno dura +2 s"
+  },
+  {
+    "nombre": "Aguijón de avispa",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Cada 4.º impacto suma 2 stacks"
+  },
+  {
+    "nombre": "Gota de ácido",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "El veneno reduce 10% la armadura del enemigo"
+  },
+  {
+    "nombre": "Antorcha corta",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "La quemadura dura +20%"
+  },
+  {
+    "nombre": "Yesca",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Los enemigos que mueren quemados explotan (3 de daño en área)"
+  },
+  {
+    "nombre": "Chispa errante",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "+15% de radio de propagación"
+  },
+  {
+    "nombre": "Tajo hondo",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "El sangrado ignora la armadura"
+  },
+  {
+    "nombre": "Sanguijuela",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "Curas 1% del daño de sangrado"
+  },
+  {
+    "nombre": "Escarcha fina",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "Congelar requiere 4 stacks en vez de 5"
+  },
+  {
+    "nombre": "Aliento helado",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "Los enemigos ralentizados reciben +10% de daño"
+  },
+  {
+    "nombre": "Corazón de vidrio",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "+1 corazón de escudo (no se regenera)"
+  },
+  {
+    "nombre": "Cota de malla",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "+3 de armadura"
+  },
+  {
+    "nombre": "Capa de plumas",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "10% de esquivar un golpe"
+  },
+  {
+    "nombre": "Anillo espejo",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Refleja el primer proyectil de cada sala"
+  },
+  {
+    "nombre": "Amuleto de calma",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "+1 s de invulnerabilidad tras recibir daño"
+  },
+  {
+    "nombre": "Botiquín de campaña",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Salud",
+    "efecto": "Cura 2 corazones"
+  },
+  {
+    "nombre": "Poción de agilidad",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Velocidad",
+    "efecto": "+30% de velocidad durante 20 s"
+  },
+  {
+    "nombre": "Poción de furia",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Daño",
+    "efecto": "+50% de daño durante 15 s"
+  },
+  {
+    "nombre": "Poción de niebla",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Defensa",
+    "efecto": "Los enemigos pierden el objetivo 8 s"
+  },
+  {
+    "nombre": "Piedra de energía",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Energía",
+    "efecto": "Restaura 50 de energía"
+  },
+  {
+    "nombre": "Bomba de humo",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Utilidad",
+    "efecto": "Aturde a los enemigos cercanos 3 s"
+  },
+  {
+    "nombre": "Bomba común",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Explosivo",
+    "efecto": "20 de daño en área"
+  },
+  {
+    "nombre": "Bomba pegajosa",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Explosivo",
+    "efecto": "Se adhiere al enemigo y explota a los 2 s"
+  },
+  {
+    "nombre": "Llave maestra",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Utilidad",
+    "efecto": "Abre cualquier puerta o cofre"
+  },
+  {
+    "nombre": "Dado de azar",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Suerte",
+    "efecto": "Recarga 4 salas: reroll de un item del suelo"
+  },
+  {
+    "nombre": "Cuerda mágica",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Utilidad",
+    "efecto": "Recarga 3 salas: vuelves a la entrada de la sala"
+  },
+  {
+    "nombre": "Campana de alarma",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Utilidad",
+    "efecto": "Recarga 2 salas: atrae a los enemigos a un punto 4 s"
+  },
+  {
+    "nombre": "Flauta de hueso",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Invocar",
+    "efecto": "Recarga 3 salas: invoca 1 espectro 10 s"
+  },
+  {
+    "nombre": "Frasco de luciérnagas",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Utilidad",
+    "efecto": "Recarga 2 salas: ilumina y revela trampas"
+  },
+  {
+    "nombre": "Escudo de madera",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Defensa",
+    "efecto": "Recarga 3 salas: bloquea 1 golpe durante 5 s"
+  },
+  {
+    "nombre": "Espejo de mano",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Defensa",
+    "efecto": "Recarga 4 salas: devuelve proyectiles 3 s"
+  },
+  {
+    "nombre": "Báculo corto",
+    "rareza": "T1",
+    "tipo": "activo",
+    "etiqueta": "Daño",
+    "efecto": "Recarga 3 salas: onda de 15 de daño"
+  },
+  {
+    "nombre": "Polilla fiel",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Familiar que bloquea proyectiles pequeños"
+  },
+  {
+    "nombre": "Gusano compañero",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Familiar que dispara con 30% de tu daño"
+  },
+  {
+    "nombre": "Luciérnaga guardiana",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Orbita y daña 3 por contacto"
+  },
+  {
+    "nombre": "Cría de araña",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Familiar cuyos disparos ralentizan"
+  },
+  {
+    "nombre": "Mini fantasma",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Familiar que atraviesa paredes y dispara"
+  },
+  {
+    "nombre": "Imán de monedas",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "Atrae las monedas de toda la sala"
+  },
+  {
+    "nombre": "Alcancía",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "+1 moneda por sala; se rompe si recibes daño"
+  },
+  {
+    "nombre": "Cofre mimético",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "15% de que un cofre sea mímico con mejor botín"
+  },
+  {
+    "nombre": "Cupón",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "-20% en los precios de tienda"
+  },
+  {
+    "nombre": "Llave doble",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "Cada llave recogida cuenta como 2"
+  },
+  {
+    "nombre": "Carta del sol",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Salud",
+    "efecto": "Cura 1 corazón"
+  },
+  {
+    "nombre": "Carta de la luna",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Utilidad",
+    "efecto": "Revela las salas secretas del piso"
+  },
+  {
+    "nombre": "Carta del herrero",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Utilidad",
+    "efecto": "Duplica un item T0 de tu inventario"
+  },
+  {
+    "nombre": "Carta de la torre",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Explosivo",
+    "efecto": "Explosiones alrededor tuyo que no te dañan"
+  },
+  {
+    "nombre": "Carta del ladrón",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Oro",
+    "efecto": "Ganas 15 monedas"
+  },
+  {
+    "nombre": "Runa de vínculo",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Utilidad",
+    "efecto": "Repite el último consumible usado"
+  },
+  {
+    "nombre": "Runa de hielo",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Hielo",
+    "efecto": "Congela a todos los enemigos 3 s"
+  },
+  {
+    "nombre": "Runa de fuego",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Fuego",
+    "efecto": "Quema a todos los enemigos de la sala"
+  },
+  {
+    "nombre": "Runa de veneno",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Veneno",
+    "efecto": "Aplica 3 stacks de veneno a todos"
+  },
+  {
+    "nombre": "Runa de sangre",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Sangre",
+    "efecto": "Aplica sangrado a todos durante 6 s"
+  },
+  {
+    "nombre": "Píldora misteriosa",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Suerte",
+    "efecto": "Efecto aleatorio entre 8, bueno o malo"
+  },
+  {
+    "nombre": "Píldora verde",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Salud",
+    "efecto": "+1 corazón máximo hasta cambiar de piso"
+  },
+  {
+    "nombre": "Píldora roja",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Daño",
+    "efecto": "+1 de daño hasta el siguiente piso"
+  },
+  {
+    "nombre": "Píldora azul",
+    "rareza": "T1",
+    "tipo": "consumible",
+    "etiqueta": "Velocidad",
+    "efecto": "+0.2 de velocidad hasta el siguiente piso"
+  },
+  {
+    "nombre": "Hierba curativa",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Medio corazón al entrar a un bioma"
+  },
+  {
+    "nombre": "Espina de rosa",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "Sangrado +1 s y reflejas 1 de daño por contacto"
+  },
+  {
+    "nombre": "Zumo de baya",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Más bayas en drops; curan medio corazón"
+  },
+  {
+    "nombre": "Mecha lenta",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Explosivo",
+    "efecto": "Las bombas tardan 1 s más y hacen +30% de daño"
+  },
+  {
+    "nombre": "Polvo de oro",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "Los enemigos congelados sueltan monedas"
+  },
+  {
+    "nombre": "Atrapasueños",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Avisa 1 s antes del ataque del jefe"
+  },
+  {
+    "nombre": "Brújula",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Revela el contenido de las salas del mapa"
+  },
+  {
+    "nombre": "Lazo de seda",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "El dash atraviesa enemigos pequeños"
+  },
+  {
+    "nombre": "Peso muerto",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Inmune a empujes"
+  },
+  {
+    "nombre": "Casco de cuero",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "-15% de daño de proyectiles"
+  },
+  {
+    "nombre": "Guante de boxeo",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Daño",
+    "efecto": "Los disparos empujan un poco al enemigo"
+  },
+  {
+    "nombre": "Pila de relámpago",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Rayo",
+    "efecto": "5% de soltar un rayo de 5 de daño"
+  },
+  {
+    "nombre": "Vara de cobre",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Rayo",
+    "efecto": "5% de aturdir 0.5 s"
+  },
+  {
+    "nombre": "Piel de salamandra",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Inmune a charcos de fuego"
+  },
+  {
+    "nombre": "Gota antigua",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Inmune a veneno"
+  },
+  {
+    "nombre": "Hoja de arena",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "8% de desorientar al enemigo 2 s"
+  },
+  {
+    "nombre": "Ojo de gato",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Ves enemigos invisibles"
+  },
+  {
+    "nombre": "Escama de pez",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "Inmune a ralentización"
+  },
+  {
+    "nombre": "Hoja de roble",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Medio corazón cada 10 stacks de veneno aplicados"
+  },
+  {
+    "nombre": "Tambor",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Cada 10 disparos, +50% de cadencia durante 2 s"
+  },
+  {
+    "nombre": "Pegamento",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos que fallan dejan una mina de 3 de daño"
+  },
+  {
+    "nombre": "Anillo de plata",
+    "rareza": "T1",
+    "tipo": "pasivo",
+    "etiqueta": "Suerte",
+    "efecto": "+2 de suerte y 10% más de corazones en drops"
+  },
+  {
+    "nombre": "Prisma roto",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos se dividen en 3 al atravesar un enemigo"
+  },
+  {
+    "nombre": "Lente ardiente",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Quieto 2 s carga un rayo de calor continuo"
+  },
+  {
+    "nombre": "Haz oscuro",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Rayo fino que atraviesa todo: 2.5× de daño, cadencia ÷3"
+  },
+  {
+    "nombre": "Cuchilla giratoria",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Arma cuerpo a cuerpo que también se lanza"
+  },
+  {
+    "nombre": "Lágrima gigante",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Disparos enormes: +80% de daño, -40% de cadencia"
+  },
+  {
+    "nombre": "Marea",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Disparos lentos que crean olas (30% de daño en área)"
+  },
+  {
+    "nombre": "Cargador",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Carga 1 s: 3× de daño y atraviesa"
+  },
+  {
+    "nombre": "Estrella fugaz",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "El primer disparo de cada sala cae como meteoro de 40"
+  },
+  {
+    "nombre": "Tormenta de hojas",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Disparos en espiral a tu alrededor"
+  },
+  {
+    "nombre": "Eco",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Cada disparo se repite desde donde estabas hace 1 s (50%)"
+  },
+  {
+    "nombre": "Arco largo",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "+3 de alcance; el daño crece con la distancia hasta +50%"
+  },
+  {
+    "nombre": "Gancho",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Los disparos arrastran al enemigo 1 tile hacia ti"
+  },
+  {
+    "nombre": "Espejismo",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Cada 6 disparos aparece un proyectil clon que persigue"
+  },
+  {
+    "nombre": "Bumerán de plata",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Regresa y golpea dos veces (el segundo al 150%)"
+  },
+  {
+    "nombre": "Colonia de esporas",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Con 5+ stacks el enemigo emite una nube que envenena a otros"
+  },
+  {
+    "nombre": "Cola de escorpión",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Máximo de 15 stacks de veneno"
+  },
+  {
+    "nombre": "Fermento",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "El veneno hace +40% pero ya no refresca su duración"
+  },
+  {
+    "nombre": "Madre de plagas",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Al matar a un enemigo envenenado nace una cría que ataca"
+  },
+  {
+    "nombre": "Fuelle",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "La quemadura se propaga con +50% de radio"
+  },
+  {
+    "nombre": "Aceite hirviendo",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Los enemigos quemados dejan fuego en el suelo al morir"
+  },
+  {
+    "nombre": "Corazón de magma",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Cada 10 enemigos quemados caídos suelta medio corazón"
+  },
+  {
+    "nombre": "Sed carmesí",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "Matar con sangrado cura 0.25 corazón (con tope global)"
+  },
+  {
+    "nombre": "Tajo en cruz",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "El sangrado se aplica también a enemigos cercanos"
+  },
+  {
+    "nombre": "Aguja de sutura",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "Enemigos sangrando reciben +20% de daño crítico"
+  },
+  {
+    "nombre": "Fractura",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "Los enemigos congelados explotan en esquirlas al morir"
+  },
+  {
+    "nombre": "Invierno eterno",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "Zona fría a tu alrededor: ralentiza 25%"
+  },
+  {
+    "nombre": "Cristal de nieve",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "Los congelados reciben +40% de daño"
+  },
+  {
+    "nombre": "Pararrayos",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Rayo",
+    "efecto": "Cada 10 s cae un rayo sobre el enemigo con más vida"
+  },
+  {
+    "nombre": "Cuenta de trueno",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Rayo",
+    "efecto": "Los rayos encadenan a 2 enemigos más"
+  },
+  {
+    "nombre": "Bobina",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Rayo",
+    "efecto": "Aturdir aplica 2 s de vulnerabilidad (+15% de daño)"
+  },
+  {
+    "nombre": "Coraza viva",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Cada sala limpia da 1 de armadura (hasta 5)"
+  },
+  {
+    "nombre": "Aura espinosa",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Quien se acerca a 1 tile recibe 5 por segundo"
+  },
+  {
+    "nombre": "Halo",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Escudo de 1 golpe que se recarga cada 20 s"
+  },
+  {
+    "nombre": "Segunda piel",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "-30% de daño de estados"
+  },
+  {
+    "nombre": "Campana de cristal",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Tras recibir daño, onda que empuja y aturde 0.5 s"
+  },
+  {
+    "nombre": "Manto sombra",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Quieto 2 s, los enemigos te notan menos"
+  },
+  {
+    "nombre": "Savia vital",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "+2 corazones máximos"
+  },
+  {
+    "nombre": "Altar menor",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Salud",
+    "efecto": "Recarga 6 salas: sacrificas 1 corazón por +2 de daño en la sala"
+  },
+  {
+    "nombre": "Vampiro menor",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Curas 3% del daño (tope de curación global)"
+  },
+  {
+    "nombre": "Reserva",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Los corazones sobrantes se vuelven escudo"
+  },
+  {
+    "nombre": "Pacto",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "+1 de daño por cada corazón vacío"
+  },
+  {
+    "nombre": "Batería de cobre",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Energía",
+    "efecto": "Regeneración de energía ×1.5"
+  },
+  {
+    "nombre": "Tomo de runas",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Energía",
+    "efecto": "Los especiales cuestan 30% menos"
+  },
+  {
+    "nombre": "Sifón",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Energía",
+    "efecto": "Cada muerte da +5 de energía"
+  },
+  {
+    "nombre": "Corazón de cuarzo",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Energía",
+    "efecto": "+25 de energía máxima y se recupera al limpiar sala"
+  },
+  {
+    "nombre": "Cripta pequeña",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Siempre tienes 2 espectros"
+  },
+  {
+    "nombre": "Cofre vivo",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Familiar que abre cofres a distancia"
+  },
+  {
+    "nombre": "Enjambre",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "5 abejas orbitan y hacen 4 de daño por contacto"
+  },
+  {
+    "nombre": "Gólem de barro",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Invocar",
+    "efecto": "Recarga 5 salas: gólem aliado durante 15 s"
+  },
+  {
+    "nombre": "Cuervo",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Familiar que roba monedas a los enemigos"
+  },
+  {
+    "nombre": "Guardián de huesos",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Bloquea proyectiles grandes"
+  },
+  {
+    "nombre": "Detonador",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Explosivo",
+    "efecto": "Recarga 4 salas: detona todas las bombas colocadas"
+  },
+  {
+    "nombre": "Reloj de arena",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Utilidad",
+    "efecto": "Recarga 6 salas: ralentiza todo 4 s"
+  },
+  {
+    "nombre": "Pergamino prohibido",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Daño",
+    "efecto": "Recarga 5 salas: 50 de daño a todos"
+  },
+  {
+    "nombre": "Brasero",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Fuego",
+    "efecto": "Recarga 4 salas: coloca un fuego fijo 10 s"
+  },
+  {
+    "nombre": "Jaula",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Utilidad",
+    "efecto": "Recarga 5 salas: atrapa a un enemigo 6 s"
+  },
+  {
+    "nombre": "Trampa de lobos",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Utilidad",
+    "efecto": "Recarga 3 salas: trampa que aturde 3 s"
+  },
+  {
+    "nombre": "Cuerno de guerra",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Daño",
+    "efecto": "Recarga 5 salas: +40% de daño tuyo y aliado 8 s"
+  },
+  {
+    "nombre": "Capa de humo",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Defensa",
+    "efecto": "Recarga 4 salas: invisible 4 s"
+  },
+  {
+    "nombre": "Ruleta",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Suerte",
+    "efecto": "Recarga 6 salas: efecto de la tabla de píldoras"
+  },
+  {
+    "nombre": "Espejo de reroll",
+    "rareza": "T2",
+    "tipo": "activo",
+    "etiqueta": "Suerte",
+    "efecto": "Recarga 7 salas: cambia todos los items del suelo"
+  },
+  {
+    "nombre": "Banco",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "Al cambiar de bioma ganas 10% de interés (máx. 10)"
+  },
+  {
+    "nombre": "Llave esqueleto",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "20% de que un cofre cerrado se abra solo"
+  },
+  {
+    "nombre": "Dado de la fortuna",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Suerte",
+    "efecto": "La suerte cuenta doble para drops de corazones"
+  },
+  {
+    "nombre": "Mapa del tesoro",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Siempre hay una sala del tesoro por bioma"
+  },
+  {
+    "nombre": "Cheque en blanco",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "Compras 1 item sin monedas; la deuda cuesta 1 corazón"
+  },
+  {
+    "nombre": "Fuego sagrado",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Sagrado",
+    "efecto": "Los disparos que queman también curan a aliados"
+  },
+  {
+    "nombre": "Cáliz de luz",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Sagrado",
+    "efecto": "+25% de daño a no-muertos y demonios"
+  },
+  {
+    "nombre": "Pluma de ángel",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Sagrado",
+    "efecto": "El primer corazón perdido de cada piso se restituye"
+  },
+  {
+    "nombre": "Lágrima sagrada",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Sagrado",
+    "efecto": "Cada 15 aciertos ganas un corazón de escudo temporal"
+  },
+  {
+    "nombre": "Ojo del vacío",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Oscuro",
+    "efecto": "Ejecuta enemigos comunes bajo 15% de vida"
+  },
+  {
+    "nombre": "Susurro",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Oscuro",
+    "efecto": "Los enemigos muertos dejan un fantasma que ataca 3 s"
+  },
+  {
+    "nombre": "Manto de sombras",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Oscuro",
+    "efecto": "Eres inmune al daño de tus propias nubes"
+  },
+  {
+    "nombre": "Pacto con el vacío",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Oscuro",
+    "efecto": "+30% de daño, -1 corazón máximo"
+  },
+  {
+    "nombre": "Brisa constante",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Viento",
+    "efecto": "Cada 5 s, una ráfaga empuja proyectiles enemigos"
+  },
+  {
+    "nombre": "Vela rasgada",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Viento",
+    "efecto": "El dash deja una estela que daña 8 por segundo"
+  },
+  {
+    "nombre": "Remolino",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Viento",
+    "efecto": "Al hacer dash atraes enemigos al centro"
+  },
+  {
+    "nombre": "Pluma de águila",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Viento",
+    "efecto": "+15% de velocidad y +1 carga de dash"
+  },
+  {
+    "nombre": "Colmena",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Las abejas familiares aplican veneno"
+  },
+  {
+    "nombre": "Resonancia",
+    "rareza": "T2",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Con 3 estados distintos aplicados, +10% de daño 5 s"
+  },
+  {
+    "nombre": "Corona de espinas",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Defensa",
+    "efecto": "Reflejas el 100% del daño por contacto"
+  },
+  {
+    "nombre": "Nueve vidas",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Revives hasta 3 veces con 1 corazón"
+  },
+  {
+    "nombre": "Fénix",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Al morir revives con toda la vida y quemas la sala (1 vez)"
+  },
+  {
+    "nombre": "Sol negro",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Oscuro",
+    "efecto": "Orbe oscuro que te sigue y daña 20 por segundo"
+  },
+  {
+    "nombre": "Ojo del dios",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Haz continuo de luz que sigue tu puntería"
+  },
+  {
+    "nombre": "Tecnología",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Rayo",
+    "efecto": "Disparos láser cortos que atraviesan todo"
+  },
+  {
+    "nombre": "Mazo del jefe",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Daño",
+    "efecto": "+100% de daño a jefes, -20% a comunes"
+  },
+  {
+    "nombre": "Tomo del infinito",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Energía",
+    "efecto": "Energía infinita 10 s tras matar a un élite"
+  },
+  {
+    "nombre": "Bestiario",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Cada élite vencido se une como aliado (hasta 3)"
+  },
+  {
+    "nombre": "Cámara de espejos",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Cada disparo sale 4 veces en direcciones opuestas"
+  },
+  {
+    "nombre": "Gran bombardero",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Explosivo",
+    "efecto": "Caen bombas solas sobre enemigos cada 4 s"
+  },
+  {
+    "nombre": "Midas",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Oro",
+    "efecto": "Los enemigos congelados se vuelven monedas al morir (×3)"
+  },
+  {
+    "nombre": "Hidra",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Veneno",
+    "efecto": "Al matar con 5+ stacks nacen 2 nubes que crecen"
+  },
+  {
+    "nombre": "Magma vivo",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Fuego",
+    "efecto": "Dejas un rastro de fuego al moverte"
+  },
+  {
+    "nombre": "Glaciar",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Hielo",
+    "efecto": "Los congelados no se descongelan en 3 s y reciben +50%"
+  },
+  {
+    "nombre": "Corazón de sangre",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "Pierdes la mitad de la vida máxima por +100% de daño"
+  },
+  {
+    "nombre": "Lluvia roja",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Sangre",
+    "efecto": "El sangrado se propaga y su tope se triplica"
+  },
+  {
+    "nombre": "Domo",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Defensa",
+    "efecto": "Recarga 8 salas: cúpula inmune 6 s que deja salir disparos"
+  },
+  {
+    "nombre": "Péndulo del tiempo",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Utilidad",
+    "efecto": "Recarga 10 salas: rebobinas 5 s tu posición y vida"
+  },
+  {
+    "nombre": "Libro de plagas",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Veneno",
+    "efecto": "Recarga 7 salas: 10 stacks de veneno a todos"
+  },
+  {
+    "nombre": "Libro de llamas",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Fuego",
+    "efecto": "Recarga 7 salas: quema y propaga por toda la sala"
+  },
+  {
+    "nombre": "Libro de escarcha",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Hielo",
+    "efecto": "Recarga 7 salas: congela todo 5 s"
+  },
+  {
+    "nombre": "Libro de sombras",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Oscuro",
+    "efecto": "Recarga 8 salas: invoca 5 sombras 10 s"
+  },
+  {
+    "nombre": "Fuente de vida",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Salud",
+    "efecto": "Recarga 8 salas: cura toda la vida"
+  },
+  {
+    "nombre": "Altar mayor",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Oscuro",
+    "efecto": "Recarga 10 salas: sacrificas 3 corazones y eliges 1 de 3 items T2"
+  },
+  {
+    "nombre": "Lámpara del genio",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Suerte",
+    "efecto": "Recarga 10 salas: un item T2 aleatorio"
+  },
+  {
+    "nombre": "Trono vacío",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Daño",
+    "efecto": "+100% de daño, -50% de cadencia"
+  },
+  {
+    "nombre": "Arma ancestral",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Daño",
+    "efecto": "Cada piso ganas un estado al azar en tus disparos"
+  },
+  {
+    "nombre": "Anillo de infinitos",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Disparo",
+    "efecto": "Rebotan sin fin pero pierden 10% de daño por rebote"
+  },
+  {
+    "nombre": "Cetro de tormenta",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Rayo",
+    "efecto": "Rayo constante al enemigo más cercano (10 por segundo)"
+  },
+  {
+    "nombre": "Bruja del bosque",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Familiar que lanza estados al azar"
+  },
+  {
+    "nombre": "Segundo corazón",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Salud",
+    "efecto": "Segunda barra de vida que se llena con monedas"
+  },
+  {
+    "nombre": "Código fuente",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Dos pasivas T1 al azar activas en cada sala"
+  },
+  {
+    "nombre": "Lente de rayos X",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Ves a través de paredes y la vida de los enemigos"
+  },
+  {
+    "nombre": "Mochila infinita",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Utilidad",
+    "efecto": "Llevas 4 consumibles y 2 activos"
+  },
+  {
+    "nombre": "Dado del caos",
+    "rareza": "T3",
+    "tipo": "activo",
+    "etiqueta": "Suerte",
+    "efecto": "Recarga 6 salas: reroll de todos tus pasivos T0 y T1"
+  },
+  {
+    "nombre": "Estandarte",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Invocar",
+    "efecto": "Los aliados heredan tus pasivas de estados"
+  },
+  {
+    "nombre": "Segador",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Oscuro",
+    "efecto": "Cada 50 muertes, +1 de daño permanente en la partida"
+  },
+  {
+    "nombre": "Sombra del sol",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Sagrado",
+    "efecto": "Inmune al daño de contacto de no-muertos y demonios"
+  },
+  {
+    "nombre": "Elegido",
+    "rareza": "T3",
+    "tipo": "pasivo",
+    "etiqueta": "Sagrado",
+    "efecto": "Una vez por piso, un golpe mortal te deja con 1 corazón"
+  }
+]

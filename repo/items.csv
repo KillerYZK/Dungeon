@@ -1,0 +1,251 @@
+nombre,rareza,tipo,etiqueta,efecto
+Dedal de latón,T0,pasivo,Daño,+0.5 de daño plano
+Cinta roja,T0,pasivo,Velocidad,+5% de velocidad
+Piedra pulida,T0,pasivo,Alcance,+0.3 de alcance
+Trébol seco,T0,pasivo,Suerte,+1 de suerte
+Bolsa de cuero,T0,pasivo,Oro,+10% de monedas al recogerlas
+Llavero oxidado,T0,pasivo,Oro,Empiezas cada bioma con 1 llave
+Vela corta,T0,pasivo,Energía,+10 de energía máxima
+Hueso de pollo,T0,pasivo,Salud,Medio corazón cada 3 salas limpias
+Diente de leche,T0,pasivo,Daño,+10% de daño a enemigos bajo 20% de vida
+Botón de cobre,T0,pasivo,Disparo,+5% de cadencia
+Pañuelo viejo,T0,pasivo,Defensa,-5% de daño recibido
+Canica azul,T0,pasivo,Disparo,+5% de velocidad de proyectil
+Lazo de hilo,T0,pasivo,Utilidad,Atrae objetos del suelo desde 1 tile
+Pluma gris,T0,pasivo,Velocidad,Dash con +10% de distancia
+Dado de hueso,T0,pasivo,Suerte,Un reroll gratis en la primera tienda
+Cuenta de ámbar,T0,pasivo,Fuego,+3% de probabilidad de quemadura
+Cuenta de jade,T0,pasivo,Veneno,+3% de probabilidad de veneno
+Cuenta de rubí,T0,pasivo,Sangre,+3% de probabilidad de sangrado
+Cuenta de zafiro,T0,pasivo,Hielo,+3% de probabilidad de ralentizar
+Moneda doble,T0,pasivo,Oro,10% de que una moneda valga el doble
+Mecha corta,T0,pasivo,Explosivo,Empiezas con 1 bomba más
+Cerilla,T0,pasivo,Fuego,Tus disparos encienden antorchas y barriles
+Botella vacía,T0,pasivo,Utilidad,Espacio para 1 consumible extra
+Bellota,T0,pasivo,Salud,+0.5 corazón máximo
+Espejo roto,T0,pasivo,Defensa,7% de bloquear un proyectil
+Anzuelo,T0,pasivo,Utilidad,Ves el contenido de los cofres cerrados
+Linterna sorda,T0,pasivo,Utilidad,Muestra las salas adyacentes
+Calcetín de lana,T0,pasivo,Defensa,No resbalas en suelo helado
+Bota de goma,T0,pasivo,Defensa,-20% de daño de charcos
+Carrete,T0,pasivo,Disparo,Los disparos giran un poco hacia los enemigos
+Hoja de laurel,T0,pasivo,Salud,Las curaciones consumibles curan +25%
+Colgante de plomo,T0,pasivo,Defensa,+1 de armadura
+Péndulo,T0,pasivo,Suerte,+2 de suerte en salas del tesoro
+Rueda de cobre,T0,pasivo,Disparo,+5% de alcance mientras estás quieto
+Sello de cera,T0,pasivo,Utilidad,Los cofres tienen 5% más de probabilidad de dar T1 o mejor
+Mapa arrugado,T0,pasivo,Utilidad,Marca el camino hasta el jefe
+Pata de conejo vieja,T0,pasivo,Suerte,+1 de suerte por cada 20 monedas (máx. +3)
+Cuerno astillado,T0,pasivo,Daño,+3% de daño a jefes
+Guante de trapo,T0,pasivo,Utilidad,Puedes empujar piedras
+Alfiler,T0,pasivo,Sangre,+5% de daño a enemigos con sangrado
+Cristal prisma,T1,pasivo,Disparo,Los disparos atraviesan 1 enemigo
+Hilo de araña,T1,pasivo,Disparo,Los disparos buscan enemigos con 15% de fuerza
+Aro de acero,T1,pasivo,Disparo,Los disparos regresan tras 3 tiles
+Semilla ramificada,T1,pasivo,Disparo,12% de dividir el disparo en 2
+Lupa,T1,pasivo,Disparo,"+1 de alcance, -10% de cadencia"
+Pistón,T1,pasivo,Disparo,"+25% de cadencia, -10% de daño"
+Plomada,T1,pasivo,Disparo,"+30% de daño, -10% de cadencia, proyectil más lento"
+Cuenta espectral,T1,pasivo,Disparo,Los disparos pasan sobre rocas y fosos
+Aguja de coser,T1,pasivo,Disparo,"Disparo doble en abanico, 60% de daño cada uno"
+Resorte,T1,pasivo,Disparo,Los disparos rebotan 2 veces
+Polvo de estrellas,T1,pasivo,Disparo,Cada 8 disparos sale uno grande con triple daño
+Tinta negra,T1,pasivo,Disparo,Los disparos dejan un charco que ralentiza 1 s
+Savia viscosa,T1,pasivo,Veneno,El veneno dura +2 s
+Aguijón de avispa,T1,pasivo,Veneno,Cada 4.º impacto suma 2 stacks
+Gota de ácido,T1,pasivo,Veneno,El veneno reduce 10% la armadura del enemigo
+Antorcha corta,T1,pasivo,Fuego,La quemadura dura +20%
+Yesca,T1,pasivo,Fuego,Los enemigos que mueren quemados explotan (3 de daño en área)
+Chispa errante,T1,pasivo,Fuego,+15% de radio de propagación
+Tajo hondo,T1,pasivo,Sangre,El sangrado ignora la armadura
+Sanguijuela,T1,pasivo,Sangre,Curas 1% del daño de sangrado
+Escarcha fina,T1,pasivo,Hielo,Congelar requiere 4 stacks en vez de 5
+Aliento helado,T1,pasivo,Hielo,Los enemigos ralentizados reciben +10% de daño
+Corazón de vidrio,T1,pasivo,Salud,+1 corazón de escudo (no se regenera)
+Cota de malla,T1,pasivo,Defensa,+3 de armadura
+Capa de plumas,T1,pasivo,Defensa,10% de esquivar un golpe
+Anillo espejo,T1,pasivo,Defensa,Refleja el primer proyectil de cada sala
+Amuleto de calma,T1,pasivo,Defensa,+1 s de invulnerabilidad tras recibir daño
+Botiquín de campaña,T1,consumible,Salud,Cura 2 corazones
+Poción de agilidad,T1,consumible,Velocidad,+30% de velocidad durante 20 s
+Poción de furia,T1,consumible,Daño,+50% de daño durante 15 s
+Poción de niebla,T1,consumible,Defensa,Los enemigos pierden el objetivo 8 s
+Piedra de energía,T1,consumible,Energía,Restaura 50 de energía
+Bomba de humo,T1,consumible,Utilidad,Aturde a los enemigos cercanos 3 s
+Bomba común,T1,consumible,Explosivo,20 de daño en área
+Bomba pegajosa,T1,consumible,Explosivo,Se adhiere al enemigo y explota a los 2 s
+Llave maestra,T1,consumible,Utilidad,Abre cualquier puerta o cofre
+Dado de azar,T1,activo,Suerte,Recarga 4 salas: reroll de un item del suelo
+Cuerda mágica,T1,activo,Utilidad,Recarga 3 salas: vuelves a la entrada de la sala
+Campana de alarma,T1,activo,Utilidad,Recarga 2 salas: atrae a los enemigos a un punto 4 s
+Flauta de hueso,T1,activo,Invocar,Recarga 3 salas: invoca 1 espectro 10 s
+Frasco de luciérnagas,T1,activo,Utilidad,Recarga 2 salas: ilumina y revela trampas
+Escudo de madera,T1,activo,Defensa,Recarga 3 salas: bloquea 1 golpe durante 5 s
+Espejo de mano,T1,activo,Defensa,Recarga 4 salas: devuelve proyectiles 3 s
+Báculo corto,T1,activo,Daño,Recarga 3 salas: onda de 15 de daño
+Polilla fiel,T1,pasivo,Invocar,Familiar que bloquea proyectiles pequeños
+Gusano compañero,T1,pasivo,Invocar,Familiar que dispara con 30% de tu daño
+Luciérnaga guardiana,T1,pasivo,Invocar,Orbita y daña 3 por contacto
+Cría de araña,T1,pasivo,Invocar,Familiar cuyos disparos ralentizan
+Mini fantasma,T1,pasivo,Invocar,Familiar que atraviesa paredes y dispara
+Imán de monedas,T1,pasivo,Oro,Atrae las monedas de toda la sala
+Alcancía,T1,pasivo,Oro,+1 moneda por sala; se rompe si recibes daño
+Cofre mimético,T1,pasivo,Oro,15% de que un cofre sea mímico con mejor botín
+Cupón,T1,pasivo,Oro,-20% en los precios de tienda
+Llave doble,T1,pasivo,Oro,Cada llave recogida cuenta como 2
+Carta del sol,T1,consumible,Salud,Cura 1 corazón
+Carta de la luna,T1,consumible,Utilidad,Revela las salas secretas del piso
+Carta del herrero,T1,consumible,Utilidad,Duplica un item T0 de tu inventario
+Carta de la torre,T1,consumible,Explosivo,Explosiones alrededor tuyo que no te dañan
+Carta del ladrón,T1,consumible,Oro,Ganas 15 monedas
+Runa de vínculo,T1,consumible,Utilidad,Repite el último consumible usado
+Runa de hielo,T1,consumible,Hielo,Congela a todos los enemigos 3 s
+Runa de fuego,T1,consumible,Fuego,Quema a todos los enemigos de la sala
+Runa de veneno,T1,consumible,Veneno,Aplica 3 stacks de veneno a todos
+Runa de sangre,T1,consumible,Sangre,Aplica sangrado a todos durante 6 s
+Píldora misteriosa,T1,consumible,Suerte,"Efecto aleatorio entre 8, bueno o malo"
+Píldora verde,T1,consumible,Salud,+1 corazón máximo hasta cambiar de piso
+Píldora roja,T1,consumible,Daño,+1 de daño hasta el siguiente piso
+Píldora azul,T1,consumible,Velocidad,+0.2 de velocidad hasta el siguiente piso
+Hierba curativa,T1,pasivo,Salud,Medio corazón al entrar a un bioma
+Espina de rosa,T1,pasivo,Sangre,Sangrado +1 s y reflejas 1 de daño por contacto
+Zumo de baya,T1,pasivo,Salud,Más bayas en drops; curan medio corazón
+Mecha lenta,T1,pasivo,Explosivo,Las bombas tardan 1 s más y hacen +30% de daño
+Polvo de oro,T1,pasivo,Oro,Los enemigos congelados sueltan monedas
+Atrapasueños,T1,pasivo,Defensa,Avisa 1 s antes del ataque del jefe
+Brújula,T1,pasivo,Utilidad,Revela el contenido de las salas del mapa
+Lazo de seda,T1,pasivo,Utilidad,El dash atraviesa enemigos pequeños
+Peso muerto,T1,pasivo,Defensa,Inmune a empujes
+Casco de cuero,T1,pasivo,Defensa,-15% de daño de proyectiles
+Guante de boxeo,T1,pasivo,Daño,Los disparos empujan un poco al enemigo
+Pila de relámpago,T1,pasivo,Rayo,5% de soltar un rayo de 5 de daño
+Vara de cobre,T1,pasivo,Rayo,5% de aturdir 0.5 s
+Piel de salamandra,T1,pasivo,Fuego,Inmune a charcos de fuego
+Gota antigua,T1,pasivo,Veneno,Inmune a veneno
+Hoja de arena,T1,pasivo,Disparo,8% de desorientar al enemigo 2 s
+Ojo de gato,T1,pasivo,Utilidad,Ves enemigos invisibles
+Escama de pez,T1,pasivo,Hielo,Inmune a ralentización
+Hoja de roble,T1,pasivo,Veneno,Medio corazón cada 10 stacks de veneno aplicados
+Tambor,T1,pasivo,Disparo,"Cada 10 disparos, +50% de cadencia durante 2 s"
+Pegamento,T1,pasivo,Disparo,Los disparos que fallan dejan una mina de 3 de daño
+Anillo de plata,T1,pasivo,Suerte,+2 de suerte y 10% más de corazones en drops
+Prisma roto,T2,pasivo,Disparo,Los disparos se dividen en 3 al atravesar un enemigo
+Lente ardiente,T2,pasivo,Fuego,Quieto 2 s carga un rayo de calor continuo
+Haz oscuro,T2,pasivo,Disparo,"Rayo fino que atraviesa todo: 2.5× de daño, cadencia ÷3"
+Cuchilla giratoria,T2,pasivo,Disparo,Arma cuerpo a cuerpo que también se lanza
+Lágrima gigante,T2,pasivo,Disparo,"Disparos enormes: +80% de daño, -40% de cadencia"
+Marea,T2,pasivo,Disparo,Disparos lentos que crean olas (30% de daño en área)
+Cargador,T2,pasivo,Disparo,Carga 1 s: 3× de daño y atraviesa
+Estrella fugaz,T2,pasivo,Disparo,El primer disparo de cada sala cae como meteoro de 40
+Tormenta de hojas,T2,pasivo,Disparo,Disparos en espiral a tu alrededor
+Eco,T2,pasivo,Disparo,Cada disparo se repite desde donde estabas hace 1 s (50%)
+Arco largo,T2,pasivo,Disparo,+3 de alcance; el daño crece con la distancia hasta +50%
+Gancho,T2,pasivo,Disparo,Los disparos arrastran al enemigo 1 tile hacia ti
+Espejismo,T2,pasivo,Disparo,Cada 6 disparos aparece un proyectil clon que persigue
+Bumerán de plata,T2,pasivo,Disparo,Regresa y golpea dos veces (el segundo al 150%)
+Colonia de esporas,T2,pasivo,Veneno,Con 5+ stacks el enemigo emite una nube que envenena a otros
+Cola de escorpión,T2,pasivo,Veneno,Máximo de 15 stacks de veneno
+Fermento,T2,pasivo,Veneno,El veneno hace +40% pero ya no refresca su duración
+Madre de plagas,T2,pasivo,Veneno,Al matar a un enemigo envenenado nace una cría que ataca
+Fuelle,T2,pasivo,Fuego,La quemadura se propaga con +50% de radio
+Aceite hirviendo,T2,pasivo,Fuego,Los enemigos quemados dejan fuego en el suelo al morir
+Corazón de magma,T2,pasivo,Fuego,Cada 10 enemigos quemados caídos suelta medio corazón
+Sed carmesí,T2,pasivo,Sangre,Matar con sangrado cura 0.25 corazón (con tope global)
+Tajo en cruz,T2,pasivo,Sangre,El sangrado se aplica también a enemigos cercanos
+Aguja de sutura,T2,pasivo,Sangre,Enemigos sangrando reciben +20% de daño crítico
+Fractura,T2,pasivo,Hielo,Los enemigos congelados explotan en esquirlas al morir
+Invierno eterno,T2,pasivo,Hielo,Zona fría a tu alrededor: ralentiza 25%
+Cristal de nieve,T2,pasivo,Hielo,Los congelados reciben +40% de daño
+Pararrayos,T2,pasivo,Rayo,Cada 10 s cae un rayo sobre el enemigo con más vida
+Cuenta de trueno,T2,pasivo,Rayo,Los rayos encadenan a 2 enemigos más
+Bobina,T2,pasivo,Rayo,Aturdir aplica 2 s de vulnerabilidad (+15% de daño)
+Coraza viva,T2,pasivo,Defensa,Cada sala limpia da 1 de armadura (hasta 5)
+Aura espinosa,T2,pasivo,Defensa,Quien se acerca a 1 tile recibe 5 por segundo
+Halo,T2,pasivo,Defensa,Escudo de 1 golpe que se recarga cada 20 s
+Segunda piel,T2,pasivo,Defensa,-30% de daño de estados
+Campana de cristal,T2,pasivo,Defensa,"Tras recibir daño, onda que empuja y aturde 0.5 s"
+Manto sombra,T2,pasivo,Defensa,"Quieto 2 s, los enemigos te notan menos"
+Savia vital,T2,pasivo,Salud,+2 corazones máximos
+Altar menor,T2,activo,Salud,Recarga 6 salas: sacrificas 1 corazón por +2 de daño en la sala
+Vampiro menor,T2,pasivo,Salud,Curas 3% del daño (tope de curación global)
+Reserva,T2,pasivo,Salud,Los corazones sobrantes se vuelven escudo
+Pacto,T2,pasivo,Salud,+1 de daño por cada corazón vacío
+Batería de cobre,T2,pasivo,Energía,Regeneración de energía ×1.5
+Tomo de runas,T2,pasivo,Energía,Los especiales cuestan 30% menos
+Sifón,T2,pasivo,Energía,Cada muerte da +5 de energía
+Corazón de cuarzo,T2,pasivo,Energía,+25 de energía máxima y se recupera al limpiar sala
+Cripta pequeña,T2,pasivo,Invocar,Siempre tienes 2 espectros
+Cofre vivo,T2,pasivo,Invocar,Familiar que abre cofres a distancia
+Enjambre,T2,pasivo,Invocar,5 abejas orbitan y hacen 4 de daño por contacto
+Gólem de barro,T2,activo,Invocar,Recarga 5 salas: gólem aliado durante 15 s
+Cuervo,T2,pasivo,Invocar,Familiar que roba monedas a los enemigos
+Guardián de huesos,T2,pasivo,Invocar,Bloquea proyectiles grandes
+Detonador,T2,activo,Explosivo,Recarga 4 salas: detona todas las bombas colocadas
+Reloj de arena,T2,activo,Utilidad,Recarga 6 salas: ralentiza todo 4 s
+Pergamino prohibido,T2,activo,Daño,Recarga 5 salas: 50 de daño a todos
+Brasero,T2,activo,Fuego,Recarga 4 salas: coloca un fuego fijo 10 s
+Jaula,T2,activo,Utilidad,Recarga 5 salas: atrapa a un enemigo 6 s
+Trampa de lobos,T2,activo,Utilidad,Recarga 3 salas: trampa que aturde 3 s
+Cuerno de guerra,T2,activo,Daño,Recarga 5 salas: +40% de daño tuyo y aliado 8 s
+Capa de humo,T2,activo,Defensa,Recarga 4 salas: invisible 4 s
+Ruleta,T2,activo,Suerte,Recarga 6 salas: efecto de la tabla de píldoras
+Espejo de reroll,T2,activo,Suerte,Recarga 7 salas: cambia todos los items del suelo
+Banco,T2,pasivo,Oro,Al cambiar de bioma ganas 10% de interés (máx. 10)
+Llave esqueleto,T2,pasivo,Oro,20% de que un cofre cerrado se abra solo
+Dado de la fortuna,T2,pasivo,Suerte,La suerte cuenta doble para drops de corazones
+Mapa del tesoro,T2,pasivo,Utilidad,Siempre hay una sala del tesoro por bioma
+Cheque en blanco,T2,pasivo,Oro,Compras 1 item sin monedas; la deuda cuesta 1 corazón
+Fuego sagrado,T2,pasivo,Sagrado,Los disparos que queman también curan a aliados
+Cáliz de luz,T2,pasivo,Sagrado,+25% de daño a no-muertos y demonios
+Pluma de ángel,T2,pasivo,Sagrado,El primer corazón perdido de cada piso se restituye
+Lágrima sagrada,T2,pasivo,Sagrado,Cada 15 aciertos ganas un corazón de escudo temporal
+Ojo del vacío,T2,pasivo,Oscuro,Ejecuta enemigos comunes bajo 15% de vida
+Susurro,T2,pasivo,Oscuro,Los enemigos muertos dejan un fantasma que ataca 3 s
+Manto de sombras,T2,pasivo,Oscuro,Eres inmune al daño de tus propias nubes
+Pacto con el vacío,T2,pasivo,Oscuro,"+30% de daño, -1 corazón máximo"
+Brisa constante,T2,pasivo,Viento,"Cada 5 s, una ráfaga empuja proyectiles enemigos"
+Vela rasgada,T2,pasivo,Viento,El dash deja una estela que daña 8 por segundo
+Remolino,T2,pasivo,Viento,Al hacer dash atraes enemigos al centro
+Pluma de águila,T2,pasivo,Viento,+15% de velocidad y +1 carga de dash
+Colmena,T2,pasivo,Veneno,Las abejas familiares aplican veneno
+Resonancia,T2,pasivo,Utilidad,"Con 3 estados distintos aplicados, +10% de daño 5 s"
+Corona de espinas,T3,pasivo,Defensa,Reflejas el 100% del daño por contacto
+Nueve vidas,T3,pasivo,Salud,Revives hasta 3 veces con 1 corazón
+Fénix,T3,pasivo,Fuego,Al morir revives con toda la vida y quemas la sala (1 vez)
+Sol negro,T3,pasivo,Oscuro,Orbe oscuro que te sigue y daña 20 por segundo
+Ojo del dios,T3,pasivo,Disparo,Haz continuo de luz que sigue tu puntería
+Tecnología,T3,pasivo,Rayo,Disparos láser cortos que atraviesan todo
+Mazo del jefe,T3,pasivo,Daño,"+100% de daño a jefes, -20% a comunes"
+Tomo del infinito,T3,pasivo,Energía,Energía infinita 10 s tras matar a un élite
+Bestiario,T3,pasivo,Invocar,Cada élite vencido se une como aliado (hasta 3)
+Cámara de espejos,T3,pasivo,Disparo,Cada disparo sale 4 veces en direcciones opuestas
+Gran bombardero,T3,pasivo,Explosivo,Caen bombas solas sobre enemigos cada 4 s
+Midas,T3,pasivo,Oro,Los enemigos congelados se vuelven monedas al morir (×3)
+Hidra,T3,pasivo,Veneno,Al matar con 5+ stacks nacen 2 nubes que crecen
+Magma vivo,T3,pasivo,Fuego,Dejas un rastro de fuego al moverte
+Glaciar,T3,pasivo,Hielo,Los congelados no se descongelan en 3 s y reciben +50%
+Corazón de sangre,T3,pasivo,Sangre,Pierdes la mitad de la vida máxima por +100% de daño
+Lluvia roja,T3,pasivo,Sangre,El sangrado se propaga y su tope se triplica
+Domo,T3,activo,Defensa,Recarga 8 salas: cúpula inmune 6 s que deja salir disparos
+Péndulo del tiempo,T3,activo,Utilidad,Recarga 10 salas: rebobinas 5 s tu posición y vida
+Libro de plagas,T3,activo,Veneno,Recarga 7 salas: 10 stacks de veneno a todos
+Libro de llamas,T3,activo,Fuego,Recarga 7 salas: quema y propaga por toda la sala
+Libro de escarcha,T3,activo,Hielo,Recarga 7 salas: congela todo 5 s
+Libro de sombras,T3,activo,Oscuro,Recarga 8 salas: invoca 5 sombras 10 s
+Fuente de vida,T3,activo,Salud,Recarga 8 salas: cura toda la vida
+Altar mayor,T3,activo,Oscuro,Recarga 10 salas: sacrificas 3 corazones y eliges 1 de 3 items T2
+Lámpara del genio,T3,activo,Suerte,Recarga 10 salas: un item T2 aleatorio
+Trono vacío,T3,pasivo,Daño,"+100% de daño, -50% de cadencia"
+Arma ancestral,T3,pasivo,Daño,Cada piso ganas un estado al azar en tus disparos
+Anillo de infinitos,T3,pasivo,Disparo,Rebotan sin fin pero pierden 10% de daño por rebote
+Cetro de tormenta,T3,pasivo,Rayo,Rayo constante al enemigo más cercano (10 por segundo)
+Bruja del bosque,T3,pasivo,Invocar,Familiar que lanza estados al azar
+Segundo corazón,T3,pasivo,Salud,Segunda barra de vida que se llena con monedas
+Código fuente,T3,pasivo,Utilidad,Dos pasivas T1 al azar activas en cada sala
+Lente de rayos X,T3,pasivo,Utilidad,Ves a través de paredes y la vida de los enemigos
+Mochila infinita,T3,pasivo,Utilidad,Llevas 4 consumibles y 2 activos
+Dado del caos,T3,activo,Suerte,Recarga 6 salas: reroll de todos tus pasivos T0 y T1
+Estandarte,T3,pasivo,Invocar,Los aliados heredan tus pasivas de estados
+Segador,T3,pasivo,Oscuro,"Cada 50 muertes, +1 de daño permanente en la partida"
+Sombra del sol,T3,pasivo,Sagrado,Inmune al daño de contacto de no-muertos y demonios
+Elegido,T3,pasivo,Sagrado,"Una vez por piso, un golpe mortal te deja con 1 corazón"
